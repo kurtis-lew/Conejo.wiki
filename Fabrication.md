@@ -1,1 +1,5 @@
-PCBs for Version 1.0 of the Conejo were fabricated at JLCPCB, making use of their 4-layer JLC3313 stackup, an ENIG-RoHS surface finish, with black solder mask and white silkscreen. While more expensive, this allows the boards to use a reversible design, where the USB-C port can be soldered on either side, allowing for 
+PCBs for Version 1.0 of the Conejo were fabricated at JLCPCB, making use of their 4-layer JLC3313 stackup, an ENIG-RoHS surface finish, with black solder mask and white silkscreen. While more expensive, this specific stackup is justified by the board's reversible design, where the USB-C port can be soldered on the top side of either the left or right half of the keyboard. Compared to their JLC7628 stackup, the tighter capacitive coupling between the inner and outer planes on the JLC3313 stackup allows for a smaller trace width on the USB data lines while maintaining their required 90-ohm differential impedance with 6mil spacing.
+
+![image](https://user-images.githubusercontent.com/27038994/188300323-b66d307d-e015-4518-b6ce-9b82b0923447.png)
+
+Although the included USB 2.0 full-speed on the nRF52840 doesn't have as strict impedance requirements as higher-speed USB interfaces, the smaller trace width is also a nice-to-have when maintaining at 2-3 line widths of spacing between neighbouring traces.
