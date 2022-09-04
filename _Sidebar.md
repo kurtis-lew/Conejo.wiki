@@ -2,5 +2,5 @@
 
 [Assembly](https://github.com/kurtis-lew/Conejo/wiki/Assembly)
 
-[Flashing](https://github.com/kurtis-lew/Conejo/wiki/Firmware)
+[Firmware](https://github.com/kurtis-lew/Conejo/wiki/Firmware)
 
