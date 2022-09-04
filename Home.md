@@ -8,7 +8,7 @@ This is the home for general information and instructions for fabricating, assem
 - MX-style hotswap sockets
 - Always-active USB-C charging
 - MAX17048 Fuel Gauge
-- RGB Underglow **UNTESTED**
+- RGB Underglow **(UNTESTED)**
 - Hip and Hop, the electric bunnies
 
 # Comparison to other offerings
