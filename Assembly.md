@@ -1,6 +1,6 @@
-Assembly was primarily completed with the use of a 946C hot plate. 
+A 'UYUE' 946C hot plate was used for most soldering, except for the USB-C, reset button, power switch, and individual switches and diodes for the key matrix; these components were assembled by hand using a soldering iron. While there is the risk of the silkscreen and solder mask being scorched by the hot plate, as shown [here](https://youtube.com/shorts/AHuU1c8rcY4?feature=share), I have not encountered such issues when using the hot plate with a low-temperature solder paste like [Chipquik SMDLTLFP](https://www.chipquik.com/datasheets/SMDLTLFP.pdf).
 
-For more information on the hot plate itself, and how to solder with it, see the following videos:
+For more information on the hot plate itself and other buyers' use-cases, see the following videos:
 - [Voltlog #210 - 946C Hot Plate Review & Teardown - **Voltlog**](https://www.youtube.com/watch?v=Gv2sRJ9y_Ok)
 - [Soldering with a hot plate - **UMassAmherstM5**](https://www.youtube.com/watch?v=ZvmTMEJF3Bk)
 - [Unboxing a Soiiw 'Upgraded' 800W Soldering Hot Plate - **John's Basement**](https://www.youtube.com/watch?v=9-zkGQbFX94)
