@@ -1,0 +1,1 @@
+PCBs for Version 1.0 of the Conejo were fabricated at JLCPCB, making use of their 4-layer JLC3313 stackup, an ENIG-RoHS surface finish, with black solder mask and white silkscreen. While more expensive, this allows the boards to use a reversible design, where the USB-C port can be soldered on either side, allowing for 
