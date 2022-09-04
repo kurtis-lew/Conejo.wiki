@@ -3,7 +3,7 @@ Welcome to the Conejo wiki!
 This is the home for general information and instructions for fabricating, assembling, and flashing ZMK onto the Conejo keyboard, an OSH split, columnar-staggered, 54-key keyboard powered by the ZMK Firmware Project.
 
 # Features
-- [Powered by ZMK!](https://github/zmkfirmware/zmk)
+- [Powered by ZMK!](https://github.com/zmkfirmware/zmk)
 - 4x6 columnar stagger key matrix with a 1x2 + 1.5u thumb cluster
 - MX-style hotswap sockets
 - Always-active USB-C charging
