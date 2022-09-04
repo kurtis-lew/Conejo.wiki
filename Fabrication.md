@@ -18,4 +18,4 @@ The Conejo's cases were designed in Onshape and have been exported as `.3mf`s fo
 - 7 top/bottom layers, Wall Line Count of 3
 - 200°C Printing Temperature, 60°C Build Plate Temperature
 
-The 3.5mm diameter holes were filled with [M2.5x3.5x3.0 heat-set inserts](https://www.aliexpress.com/item/1005002072644387.html?spm=a2g0o.order_list.0.0.6e2e1802h53uoV), which were paired with 5mm-long M2.5 screws to mount the PCBs inside of the cases.
+The 3.5mm diameter holes were filled with [M2.5x3.5x3.0 heat-set inserts](https://www.aliexpress.com/item/1005002072644387.html?spm=a2g0o.order_list.0.0.6e2e1802h53uoV), which were paired with [5mm-long M2.5 screws](https://www.aliexpress.com/item/32581771052.html?spm=a2g0o.order_list.0.0.6e2e1802h53uoV) to mount the PCBs inside of the cases.
