@@ -1,5 +1,7 @@
 A 'UYUE' 946C hot plate was used for most soldering, except for the USB-C, reset button, power switch, and individual switches and diodes for the key matrix; these components were assembled by hand using a soldering iron. While there is the risk of the silkscreen and solder mask being scorched by the hot plate, as shown [here](https://youtube.com/shorts/AHuU1c8rcY4?feature=share), I have not encountered such issues when using the hot plate with a low-temperature solder paste like [Chipquik SMDLTLFP](https://www.chipquik.com/datasheets/SMDLTLFP.pdf).
 
+After placing the components, the hot plate temperature was set to 165°C and was allowed to heat until the solder paste liquified and became shiny. I'll note here that thorough temperature measurements with an external thermometer/thermocouple was ***not*** conducted, although in future prototyping, this is definitely an area of interest.
+
 For more information on the hot plate itself and other buyers' use-cases, see the following videos:
 - [Voltlog #210 - 946C Hot Plate Review & Teardown - **Voltlog**](https://www.youtube.com/watch?v=Gv2sRJ9y_Ok)
 - [Soldering with a hot plate - **UMassAmherstM5**](https://www.youtube.com/watch?v=ZvmTMEJF3Bk)
