@@ -5,13 +5,20 @@ Most information regarding flashing a bootloader can be found from Joric's [nRFM
 My fork of the Adafruit nRF52 Bootloader with the Conejo board definition located in `src/boards/conejo` can be found [here](https://github.com/kurtis-lew/Adafruit_nRF52_Bootloader/tree/Conejo/).
 
 To define your own board, the following files are needed:
-- [`board.h`](#board-h)
-- `board.mk`
-- `pinconfig.c`
+- [`board.h`](#boardh)
+- [`board.mk`](#boardmk)
+- [`pinconfig.c`](#pinconfigc)
 
 ### `board.h`
 
 ### `board.mk`
+
+Contains a single variable, `MCU_SUB_VARIANT`, set to the SOC that you are working with. In the case of the Conejo, which uses the nRF52840 version of the MINEW MS88SF3, its `board.mk` looks like this:
+
+```
+MCU_SUB_VARIANT = nrf52840
+
+```
 
 ### `pinconfig.c`
 
