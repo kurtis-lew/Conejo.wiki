@@ -12,4 +12,4 @@ For more information on the hot plate itself and other buyers' use-cases, see th
 - [Unboxing a Soiiw 'Upgraded' 800W Soldering Hot Plate - **John's Basement**](https://www.youtube.com/watch?v=9-zkGQbFX94)
 - [My First Attempt at Hot Plate Soldering - **John's Basement**](https://www.youtube.com/watch?v=scEFmqwsxQk)
 
-From general research, it would appear that the brand name of the specific hot plate you purchase doesn't necessarily matter, as long as it's a blue box with a heated surface with an 800-850 power rating in the description, you should be fine.
+From general research, it would appear that the brand name of the specific hot plate you purchase doesn't necessarily matter, as long as it's a blue box with a heated surface with an 800-850W power rating in the description, you should be fine.
