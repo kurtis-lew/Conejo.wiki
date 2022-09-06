@@ -37,7 +37,7 @@ Although the Conejo was designed to be wireless-first, RGB-lovers may rejoice wi
 - [PCB Grounding Techniques for Plated PCB Mounting Holes - **Zachariah Peterson - Altium Ltd.**](https://resources.altium.com/p/pcb-grounding-techniques-for-plated-pcb-mounting-holes)
 - [nice!nano Schematic - **Nice Technologies LLC**](https://nicekeyboards.com/docs/nice-nano/pinout-schematic/#schematic)
 - [nRFMicro Wiki (Components) - **Joric**](https://github.com/joric/nrfmicro/wiki/Components)
-- [MS88SF3 nRF52840 Datasheet](https://www.minew.com/wp-content/uploads/2021/05/MS88SF3_V1.1-nRF52840-Datasheet.pdf)
+- [MS88SF3 nRF52840 Datasheet - **MINEW**](https://www.minew.com/wp-content/uploads/2021/05/MS88SF3_V1.1-nRF52840-Datasheet.pdf)
 
 ## Bootloader/Firmware
 - [nRFMicro Wiki (Bootloader) - **Joric**](https://github.com/joric/nrfmicro/wiki/Bootloader)
