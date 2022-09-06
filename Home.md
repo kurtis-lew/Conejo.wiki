@@ -16,9 +16,17 @@ This is the home for general information and instructions for fabricating, assem
 
 With its onboard MS88SF3 nRF52840 modules in each half, the Conejo is a _board_, rather than a _shield_ that gets its microcontroller from a pro-micro-style interconnect. For more information on these terms, see the ZMK documentation [here](https://zmk.dev/docs/faq#what-is-a-board).
 
-Therefore, since all power management, battery life measurement, and other peripherals like RGB are like the [nice!nano](https://nicekeyboards.com/nice-nano), the [nRFMicro](https://github.com/joric/nrfmicro/wiki)
+Therefore, since all power path management, battery life measurement, external VCC control, and other peripherals are integrated onto the same PCB, it is more valuable to compare the Conejo's features to other boards like the [nice!nano](https://nicekeyboards.com/nice-nano), the [nRFMicro](https://github.com/joric/nrfmicro/wiki), or the [Mikoto](https://github.com/zhiayang/mikoto) to name a few. The nRFMicro wiki's [Alternatives page](https://github.com/joric/nrfmicro/wiki/Alternatives) does an excellent job of comparing the latter three options; they're quite common for use in Iris Rev. 2.7s (pre-onboard ATmega32u4), Lily58s, and Cornes that run ZMK.
 
+Where the Conejo stands out, however, is its always-on charging circuit, pictured below.
 
+![image](https://user-images.githubusercontent.com/27038994/188544346-2a93f081-3326-4917-a4b5-f732e2b6a872.png)
+
+As the image states, when the voltage between the gate and the source of the N-channel MOSFET is set high from the USB being plugged in, the [BQ24075 charging IC](https://www.ti.com/lit/gpn/bq24075)'s `SYSOFF` pin is set low. This means that the battery can always stay connected to the charging IC while preserving the ability to use `SW1` turn on and off the keyboard when it is not charging. ***I'd like to give a huge thanks to [@ebastler](https://github.com/ebastler) for letting me reference this particular schematic snippet when designing the Conejo***. It is a very simple, but much-needed quality-of-life upgrade for using a battery-powered, ZMK keyboard.
+
+With respect to battery-life measurement, the Conejo uses a 
+
+External VCC on the 
 
 # References
 
