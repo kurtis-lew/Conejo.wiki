@@ -36,9 +36,10 @@ Although the Conejo was designed to be wireless-first, RGB-lovers may rejoice wi
 - [The Myth of Three Capacitor Values - **Eric Bogatin, Larry Smith, and Steve Sandler - Signal Integrity Journal**](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
 - [PCB Grounding Techniques for Plated PCB Mounting Holes - **Zachariah Peterson - Altium Ltd.**](https://resources.altium.com/p/pcb-grounding-techniques-for-plated-pcb-mounting-holes)
 - [nice!nano Schematic - **Nice Technologies LLC**](https://nicekeyboards.com/docs/nice-nano/pinout-schematic/#schematic)
+- [nRFMicro Wiki (Components) - **Joric**](https://github.com/joric/nrfmicro/wiki/Components)
 
 ## Bootloader/Firmware
-- [nRFMicro Wiki - **Joric**](https://github.com/joric/nrfmicro/wiki)
+- [nRFMicro Wiki (Bootloader) - **Joric**](https://github.com/joric/nrfmicro/wiki/Bootloader)
 - [nRF52 Bootloader - **Adafruit**](https://github.com/adafruit/Adafruit_nRF52_Bootloader)
 - [Programming Microcontrollers using OpenOCD on a Raspberry Pi - **Adafruit**](https://learn.adafruit.com/programming-microcontrollers-using-openocd-on-raspberry-pi)
 
