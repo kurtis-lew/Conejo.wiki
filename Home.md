@@ -34,8 +34,8 @@ Although the Conejo was designed to be wireless-first, RGB-lovers may rejoice wi
 ## Hardware Design
 - [ZMK Hardware Design Guide - **ebastler**](https://github.com/ebastler/zmk-designguide)
 - [The Myth of Three Capacitor Values - **Eric Bogatin, Larry Smith, and Steve Sandler - Signal Integrity Journal**](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
-- [PCB Grounding Techniques for Plated PCB Mounting Holes - **Zachariah Peterson** - Altium Ltd.](https://resources.altium.com/p/pcb-grounding-techniques-for-plated-pcb-mounting-holes)
-- 
+- [PCB Grounding Techniques for Plated PCB Mounting Holes - **Zachariah Peterson - Altium Ltd.**](https://resources.altium.com/p/pcb-grounding-techniques-for-plated-pcb-mounting-holes)
+- [nice!nano Schematic - **Nice Technologies LLC**](https://nicekeyboards.com/docs/nice-nano/pinout-schematic/#schematic)
 
 ## Bootloader/Firmware
 - [nRFMicro Wiki - **Joric**](https://github.com/joric/nrfmicro/wiki)
