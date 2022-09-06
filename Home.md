@@ -39,9 +39,13 @@ Although the Conejo was designed to be wireless-first, RGB-lovers may rejoice wi
 - [nRFMicro Wiki (Components) - **Joric**](https://github.com/joric/nrfmicro/wiki/Components)
 - [MS88SF3 nRF52840 Datasheet - **MINEW**](https://www.minew.com/wp-content/uploads/2021/05/MS88SF3_V1.1-nRF52840-Datasheet.pdf)
 
-## Bootloader/Firmware
+## Bootloader
 - [nRFMicro Wiki (Bootloader) - **Joric**](https://github.com/joric/nrfmicro/wiki/Bootloader)
 - [nRF52 Bootloader - **Adafruit**](https://github.com/adafruit/Adafruit_nRF52_Bootloader)
 - [Programming Microcontrollers using OpenOCD on a Raspberry Pi - **Adafruit**](https://learn.adafruit.com/programming-microcontrollers-using-openocd-on-raspberry-pi)
+
+## ZMK Firmware
+- [ZMK Documentation](https://zmk.dev/docs)
+- [ZMK Discord](https://zmk.dev/community/discord/invite)
 
 
