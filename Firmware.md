@@ -20,6 +20,11 @@ MCU_SUB_VARIANT = nrf52840
 
 ```
 
+Searching the existing boards in the Adafruit nRF52 Bootloader repository, valid values for `MCU_SUB_VARIANT` include:
+- `nrf52`
+- `nrf52833`
+- `nrf52840`
+
 ### `pinconfig.c`
 
 ## Flashing the bootloader
