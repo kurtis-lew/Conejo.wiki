@@ -8,7 +8,8 @@ This is the home for general information and instructions for fabricating, assem
 - 4x6 columnar stagger key matrix with a 1x2 + 1.5u thumb cluster
 - MX-style hotswap sockets
 - Always-active USB-C charging
-- MAX17048 Fuel Gauge
+- [MAX17048 Fuel Gauge](https://www.maximintegrated.com/en/products/power/battery-management/MAX17048.html)
+- TC2030-based SWD flashing
 - RGB Underglow **(UNTESTED)**
 - Hip and Hop, the electric bunnies
 
@@ -24,15 +25,17 @@ Where the Conejo stands out, however, is its always-on charging circuit, picture
 
 As the image states, when the voltage between the gate and the source of the N-channel MOSFET is set high from the USB being plugged in, the [BQ24075 charging IC](https://www.ti.com/lit/gpn/bq24075)'s `SYSOFF` pin is set low. This means that the battery can always stay connected to the charging IC while preserving the ability to use `SW1` turn on and off the keyboard when it is not charging. ***I'd like to give a huge thanks to [@ebastler](https://github.com/ebastler) for letting me reference this particular schematic snippet when designing the Conejo***. It is a very simple, but much-needed quality-of-life upgrade for using a battery-powered, ZMK keyboard.
 
-With respect to battery-life measurement, the Conejo uses a 
+Instead of estimating battery life by measuring `VDDH` on the nRF52840, the Conejo uses a [MAX17048 Fuel Gauge](https://www.maximintegrated.com/en/products/power/battery-management/MAX17048.html) IC. This allows for direct battery-percentage measurements, even while charging, compared to the `VDDH`-measuring solutions that always give a 100%-battery reading when the keyboard is plugged in.
 
-External VCC on the 
+Although the Conejo was designed to be wireless-first, RGB-lovers may rejoice with the included 3-pin header located at the bottom of the board. _At the time of writing this wiki, the MOSI line for controlling the RGB has been untested, although external VCC control via the P/N-channel MOSFET pair is completely functional_.
 
 # References
 
 ## Hardware Design
 - [ZMK Hardware Design Guide - **ebastler**](https://github.com/ebastler/zmk-designguide)
 - [The Myth of Three Capacitor Values - **Eric Bogatin, Larry Smith, and Steve Sandler - Signal Integrity Journal**](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
+- [PCB Grounding Techniques for Plated PCB Mounting Holes - **Zachariah Peterson** - Altium Ltd.](https://resources.altium.com/p/pcb-grounding-techniques-for-plated-pcb-mounting-holes)
+- 
 
 ## Bootloader/Firmware
 - [nRFMicro Wiki - **Joric**](https://github.com/joric/nrfmicro/wiki)
