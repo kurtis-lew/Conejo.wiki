@@ -11,6 +11,25 @@ To define your own board, the following files are needed:
 
 ### `board.h`
 
+For the purposes of this guide, there are five main sections that comprise a `board.h` file.
+
+- General Config
+- LEDs
+- Buttons
+- BLE OTA
+- USB
+
+#### General Config
+
+#### LEDs
+
+#### Buttons
+
+#### BLE OTA
+
+#### USB
+
+
 ### `board.mk`
 
 Contains a single variable, `MCU_SUB_VARIANT`, set to the SOC that you are working with. In the case of the Conejo, which uses the nRF52840 version of the MINEW MS88SF3, its `board.mk` looks like this:
